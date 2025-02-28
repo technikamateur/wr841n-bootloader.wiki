@@ -14,4 +14,7 @@ find ./ap143-2.0/boot/u-boot/cpu/ -mindepth 1 -name mips -prune -o -exec rm -rf 
 
 # unused libs
 cd ap143-2.0/boot/u-boot && rm -r lib_i386 lib_m68k lib_microblaze lib_nios lib_nios2 lib_ppc lib_blackfin lib_arm
+
+# more unused stuff
+cd ap143-2.0/boot/u-boot && rm -r dtt nvram_mngr fs examples disk
 ```
