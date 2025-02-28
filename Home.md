@@ -17,4 +17,7 @@ cd ap143-2.0/boot/u-boot && rm -r lib_i386 lib_m68k lib_microblaze lib_nios lib_
 
 # more unused stuff
 cd ap143-2.0/boot/u-boot && rm -r dtt nvram_mngr fs examples disk
+
+# unused boards
+find ap143-2.0/boot/u-boot/board -mindepth 1 \( -name ar7240 -o -name atheros \) -prune -o -exec rm -rf {} +
 ```
