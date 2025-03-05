@@ -1,7 +1,9 @@
 Welcome to the wr841n-bootloader wiki!
 
 # Changes from GPL source
-## Remove unnecessary files
+TP-Link publishes all code under GPL license on the webpage: https://www.tp-link.com/us/support/gpl-code/
+
+## Remove unnecessary files (kernel/wireless stuff)
 ``` bash
 # unrelated to bootloader
 rm -r apps ap143-2.0/apps ap143-2.0/linux filesystem kernel_modules pb92 web_server rootfs.* webs images
