@@ -20,4 +20,7 @@ cd ap143-2.0/boot/u-boot && rm -r dtt nvram_mngr fs examples disk
 
 # unused boards
 find ap143-2.0/boot/u-boot/board -mindepth 1 \( -name ar7240 -o -name atheros \) -prune -o -exec rm -rf {} +
+
+# u-boot tools
+cd ap143-2.0/boot/u-boot/tools && rm -r bddb scripts updater gdb env easylogo
 ```
